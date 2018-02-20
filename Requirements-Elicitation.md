@@ -10,7 +10,7 @@
 
 1.1.1. X-axis shall contain time variable.
 
-1.1.1.1. Time variable shall be updated every 5 minutes (time variable shall be modified) until the program is shut or paused.
+1.1.1.1. Time variable shall be updated every 5 minutes (time variable may be modified) until the program is shut or paused.
 
 1.1.2. Y-axis shall contain value variable.
 
@@ -24,7 +24,7 @@
 
 1.2.1. X-axis shall contain time variable.
 
-1.2.1.1. Time variable shall be updated every 5 minutes (time variable shall be modified) until the program is shut or paused.
+1.2.1.1. Time variable shall be updated every 5 minutes (time variable may be modified) until the program is shut or paused.
 
 1.2.2. Y-axis shall contain number of tweets variable.
 
