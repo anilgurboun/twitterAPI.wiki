@@ -34,7 +34,7 @@
 
 1.2.2.2. Fetched value shall be visible on the graph for end-users to see.
 
-1.3. Lineer lines on the graph shall be different colors.
+1.3. Linear lines on the graph shall be different colors.
 
 1.4. User shall be able to hide one of the lines to see the other value clearer.
 
