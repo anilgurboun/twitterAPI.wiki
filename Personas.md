@@ -1,5 +1,5 @@
 # Persona 1 -  "Moon" 
-Moon is in his late twenties,
+Moon is in his late twenties,  
 He spent his family heritage on cryptocurrencies believing their value will rise up to the moon,
 Cryptocurrency value displaying applications and exchange market applications are indispensable for him,
 He constantly refreshes his applications to check on his total earnings,
