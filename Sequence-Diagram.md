@@ -1,0 +1,1 @@
+![](https://github.com/anilgurboun/twitterAPI/blob/master/ionic-charts/src/assets/img/sequence_diagram.png?raw=true)
