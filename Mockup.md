@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/anilgurboun/twitterAPI/master/ionic-charts/src/assets/imgs/image002.png)
+![](https://github.com/anilgurboun/twitterAPI/raw/1f3d784be8751be2f891edd3ed1a86d0d7de16fd/ionic-charts/src/assets/imgs/image001.png)
